@@ -1,0 +1,1054 @@
+[
+ {
+  "file": "g1_01.png",
+  "group": "g1",
+  "prompt": "dashcam photo from inside a car, eye-level road view, Vietnamese residential street, a city bus parked at the right curb, a small child in school uniform stepping out from behind the front of the bus, child half hidden by the bus, overcast day, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17100,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g1_02.png",
+  "group": "g1",
+  "prompt": "dashcam photo from inside a car, eye-level road view, narrow Vietnamese neighborhood street, a parked bus on the left, a boy with a backpack running out from behind the rear of the bus, half of his body visible, afternoon sun, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17101,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g1_03.png",
+  "group": "g1",
+  "prompt": "dashcam photo from inside a car, eye-level road view, street in front of a Vietnamese primary school, a parked school bus, two children crossing in front of the bus, parents waiting on motorbikes, morning, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17102,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g1_04.png",
+  "group": "g1",
+  "prompt": "dashcam photo from inside a car, eye-level road view, Vietnamese residential street at dusk, street lights on, a parked bus at the curb, a little girl peeking out from behind the bus, a car parked behind the bus, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17103,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g1_05.png",
+  "group": "g1",
+  "prompt": "dashcam photo from inside a car, eye-level road view, Vietnamese residential street, a city bus parked at the right curb, a small child in school uniform stepping out from behind the front of the bus, child half hidden by the bus, overcast day, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17104,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g1_06.png",
+  "group": "g1",
+  "prompt": "dashcam photo from inside a car, eye-level road view, narrow Vietnamese neighborhood street, a parked bus on the left, a boy with a backpack running out from behind the rear of the bus, half of his body visible, afternoon sun, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17105,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g1_07.png",
+  "group": "g1",
+  "prompt": "dashcam photo from inside a car, eye-level road view, street in front of a Vietnamese primary school, a parked school bus, two children crossing in front of the bus, parents waiting on motorbikes, morning, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17106,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g1_08.png",
+  "group": "g1",
+  "prompt": "dashcam photo from inside a car, eye-level road view, Vietnamese residential street at dusk, street lights on, a parked bus at the curb, a little girl peeking out from behind the bus, a car parked behind the bus, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17107,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g1_09.png",
+  "group": "g1",
+  "prompt": "dashcam footage, road-level view from the driving lane, a bus parked on the right side of a Vietnamese street, a young child walking out into the road from in front of the bus, close distance, daytime, photorealistic, natural proportions, sharp focus",
+  "negative": "dashboard, steering wheel, hands, car interior, rearview mirror, side mirror, windshield frame, cartoon, illustration, 3d render, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, aerial view, top-down view",
+  "seed": 27000,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "round": 2,
+  "kept": false
+ },
+ {
+  "file": "g1_10.png",
+  "group": "g1",
+  "prompt": "dashcam footage, road-level view from the driving lane, Vietnamese street, a school bus stopped at the roadside, a schoolboy with a backpack crossing the road just in front of the bus, photorealistic, natural proportions, sharp focus",
+  "negative": "dashboard, steering wheel, hands, car interior, rearview mirror, side mirror, windshield frame, cartoon, illustration, 3d render, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, aerial view, top-down view",
+  "seed": 27001,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "round": 2,
+  "kept": false
+ },
+ {
+  "file": "g1_11.png",
+  "group": "g1",
+  "prompt": "dashcam footage, road-level view from the driving lane, a child running across a Vietnamese street out from between a parked bus and a parked car, daytime, photorealistic, natural proportions, sharp focus",
+  "negative": "dashboard, steering wheel, hands, car interior, rearview mirror, side mirror, windshield frame, cartoon, illustration, 3d render, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, aerial view, top-down view",
+  "seed": 27002,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "round": 2,
+  "kept": false
+ },
+ {
+  "file": "g1_12.png",
+  "group": "g1",
+  "prompt": "dashcam footage, road-level view from the driving lane, Vietnamese neighborhood street, a parked minibus, a little girl at the front corner of the bus about to step into the road, afternoon, photorealistic, natural proportions, sharp focus",
+  "negative": "dashboard, steering wheel, hands, car interior, rearview mirror, side mirror, windshield frame, cartoon, illustration, 3d render, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, aerial view, top-down view",
+  "seed": 27003,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "round": 2,
+  "kept": false
+ },
+ {
+  "file": "g1_13.png",
+  "group": "g1",
+  "prompt": "dashcam footage, road-level view from the driving lane, a bus parked on the right side of a Vietnamese street, a young child walking out into the road from in front of the bus, close distance, daytime, photorealistic, natural proportions, sharp focus",
+  "negative": "dashboard, steering wheel, hands, car interior, rearview mirror, side mirror, windshield frame, cartoon, illustration, 3d render, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, aerial view, top-down view",
+  "seed": 27004,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "round": 2,
+  "kept": true
+ },
+ {
+  "file": "g1_14.png",
+  "group": "g1",
+  "prompt": "dashcam footage, road-level view from the driving lane, Vietnamese street, a school bus stopped at the roadside, a schoolboy with a backpack crossing the road just in front of the bus, photorealistic, natural proportions, sharp focus",
+  "negative": "dashboard, steering wheel, hands, car interior, rearview mirror, side mirror, windshield frame, cartoon, illustration, 3d render, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, aerial view, top-down view",
+  "seed": 27005,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "round": 2,
+  "kept": false
+ },
+ {
+  "file": "g1_15.png",
+  "group": "g1",
+  "prompt": "dashcam footage, road-level view from the driving lane, a child running across a Vietnamese street out from between a parked bus and a parked car, daytime, photorealistic, natural proportions, sharp focus",
+  "negative": "dashboard, steering wheel, hands, car interior, rearview mirror, side mirror, windshield frame, cartoon, illustration, 3d render, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, aerial view, top-down view",
+  "seed": 27006,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "round": 2,
+  "kept": false
+ },
+ {
+  "file": "g1_16.png",
+  "group": "g1",
+  "prompt": "dashcam footage, road-level view from the driving lane, Vietnamese neighborhood street, a parked minibus, a little girl at the front corner of the bus about to step into the road, afternoon, photorealistic, natural proportions, sharp focus",
+  "negative": "dashboard, steering wheel, hands, car interior, rearview mirror, side mirror, windshield frame, cartoon, illustration, 3d render, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, aerial view, top-down view",
+  "seed": 27007,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "round": 2,
+  "kept": false
+ },
+ {
+  "file": "g1_17.png",
+  "group": "g1",
+  "prompt": "dashcam footage, road-level view from the driving lane, a bus parked on the right side of a Vietnamese street, a young child walking out into the road from in front of the bus, close distance, daytime, photorealistic, natural proportions, sharp focus",
+  "negative": "dashboard, steering wheel, hands, car interior, rearview mirror, side mirror, windshield frame, cartoon, illustration, 3d render, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, aerial view, top-down view",
+  "seed": 27008,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "round": 2,
+  "kept": true
+ },
+ {
+  "file": "g1_18.png",
+  "group": "g1",
+  "prompt": "dashcam footage, road-level view from the driving lane, Vietnamese street, a school bus stopped at the roadside, a schoolboy with a backpack crossing the road just in front of the bus, photorealistic, natural proportions, sharp focus",
+  "negative": "dashboard, steering wheel, hands, car interior, rearview mirror, side mirror, windshield frame, cartoon, illustration, 3d render, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, aerial view, top-down view",
+  "seed": 27009,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "round": 2,
+  "kept": true
+ },
+ {
+  "file": "g1_19.png",
+  "group": "g1",
+  "prompt": "dashcam footage, road-level view from the driving lane, a child running across a Vietnamese street out from between a parked bus and a parked car, daytime, photorealistic, natural proportions, sharp focus",
+  "negative": "dashboard, steering wheel, hands, car interior, rearview mirror, side mirror, windshield frame, cartoon, illustration, 3d render, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, aerial view, top-down view",
+  "seed": 27010,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "round": 2,
+  "kept": false
+ },
+ {
+  "file": "g1_20.png",
+  "group": "g1",
+  "prompt": "dashcam footage, road-level view from the driving lane, Vietnamese neighborhood street, a parked minibus, a little girl at the front corner of the bus about to step into the road, afternoon, photorealistic, natural proportions, sharp focus",
+  "negative": "dashboard, steering wheel, hands, car interior, rearview mirror, side mirror, windshield frame, cartoon, illustration, 3d render, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, aerial view, top-down view",
+  "seed": 27011,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "round": 2,
+  "kept": false
+ },
+ {
+  "file": "g2_01.png",
+  "group": "g2",
+  "prompt": "dashcam photo from inside a car, eye-level road view, Hanoi street at night in heavy rain, a pedestrian in a colorful plastic raincoat crossing in front of the car, a city bus stopped ahead, wet road reflections, raindrops on windshield, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17200,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g2_02.png",
+  "group": "g2",
+  "prompt": "dashcam photo from inside a car, eye-level road view, Hanoi street at night, heavy rain, a person with an umbrella walking across a zebra crossing, glare from oncoming headlights, puddles reflecting street lights, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17201,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g2_03.png",
+  "group": "g2",
+  "prompt": "dashcam photo from inside a car, eye-level road view, rainy night in a Vietnamese city, a bus stopped at a bus stop, a pedestrian stepping out from in front of the bus, partially hidden, motorbike riders in rain ponchos, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17202,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g2_04.png",
+  "group": "g2",
+  "prompt": "dashcam photo from inside a car, eye-level road view, night, heavy rain, Hanoi avenue, a car ahead with red tail lights, two pedestrians in raincoats crossing between cars, rain streaks, low visibility, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17203,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g2_05.png",
+  "group": "g2",
+  "prompt": "dashcam photo from inside a car, eye-level road view, Hanoi street at night in heavy rain, a pedestrian in a colorful plastic raincoat crossing in front of the car, a city bus stopped ahead, wet road reflections, raindrops on windshield, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17204,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g2_06.png",
+  "group": "g2",
+  "prompt": "dashcam photo from inside a car, eye-level road view, Hanoi street at night, heavy rain, a person with an umbrella walking across a zebra crossing, glare from oncoming headlights, puddles reflecting street lights, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17205,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g2_07.png",
+  "group": "g2",
+  "prompt": "dashcam photo from inside a car, eye-level road view, rainy night in a Vietnamese city, a bus stopped at a bus stop, a pedestrian stepping out from in front of the bus, partially hidden, motorbike riders in rain ponchos, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17206,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g2_08.png",
+  "group": "g2",
+  "prompt": "dashcam photo from inside a car, eye-level road view, night, heavy rain, Hanoi avenue, a car ahead with red tail lights, two pedestrians in raincoats crossing between cars, rain streaks, low visibility, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17207,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g3_01.png",
+  "group": "g3",
+  "prompt": "dashcam photo from inside a car, eye-level road view, narrow alley in Ho Chi Minh City, daytime, parked cars along one side, people walking, a street vendor cart, motorbikes parked by the doors, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17300,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g3_02.png",
+  "group": "g3",
+  "prompt": "dashcam photo from inside a car, eye-level road view, narrow Vietnamese alley, a white van parked half on the sidewalk, an elderly woman walking, children playing near the van, bright daytime, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17301,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g3_03.png",
+  "group": "g3",
+  "prompt": "dashcam photo from inside a car, eye-level road view, small alley in Hanoi old quarter, a parked taxi and a parked sedan, pedestrians walking in the middle of the alley, street food stall, daytime, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17302,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g3_04.png",
+  "group": "g3",
+  "prompt": "dashcam photo from inside a car, eye-level road view, narrow residential alley in Vietnam, a car driving slowly ahead, a man carrying goods walking beside it, parked cars, sunny noon, hard shadows, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17303,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g3_05.png",
+  "group": "g3",
+  "prompt": "dashcam photo from inside a car, eye-level road view, narrow alley in Ho Chi Minh City, daytime, parked cars along one side, people walking, a street vendor cart, motorbikes parked by the doors, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17304,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g3_06.png",
+  "group": "g3",
+  "prompt": "dashcam photo from inside a car, eye-level road view, narrow Vietnamese alley, a white van parked half on the sidewalk, an elderly woman walking, children playing near the van, bright daytime, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17305,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g3_07.png",
+  "group": "g3",
+  "prompt": "dashcam photo from inside a car, eye-level road view, small alley in Hanoi old quarter, a parked taxi and a parked sedan, pedestrians walking in the middle of the alley, street food stall, daytime, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17306,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g3_08.png",
+  "group": "g3",
+  "prompt": "dashcam photo from inside a car, eye-level road view, narrow residential alley in Vietnam, a car driving slowly ahead, a man carrying goods walking beside it, parked cars, sunny noon, hard shadows, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17307,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g4_01.png",
+  "group": "g4",
+  "prompt": "dashcam photo from inside a car, eye-level road view, Vietnamese rural road in dense fog, early morning, a bus and cars ahead with headlights on, a person walking on the roadside, low visibility, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17400,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g4_02.png",
+  "group": "g4",
+  "prompt": "dashcam photo from inside a car, eye-level road view, Vietnamese highway in thick mist, a truck and a passenger bus ahead, a farmer with a conical hat standing on the road shoulder, headlights glowing in fog, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17401,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g4_03.png",
+  "group": "g4",
+  "prompt": "dashcam photo from inside a car, eye-level road view, Vietnamese city street at sunset, strong backlight, sun low in front of the camera, lens flare, silhouettes of pedestrians crossing, a bus ahead, cars, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17402,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g4_04.png",
+  "group": "g4",
+  "prompt": "dashcam photo from inside a car, eye-level road view, morning sun glare on a Vietnamese road, backlit scene, a person crossing in front of a parked bus, high contrast, cars in shadow, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17403,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g4_05.png",
+  "group": "g4",
+  "prompt": "dashcam photo from inside a car, eye-level road view, Vietnamese rural road in dense fog, early morning, a bus and cars ahead with headlights on, a person walking on the roadside, low visibility, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17404,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g4_06.png",
+  "group": "g4",
+  "prompt": "dashcam photo from inside a car, eye-level road view, Vietnamese highway in thick mist, a truck and a passenger bus ahead, a farmer with a conical hat standing on the road shoulder, headlights glowing in fog, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17405,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g4_07.png",
+  "group": "g4",
+  "prompt": "dashcam photo from inside a car, eye-level road view, Vietnamese city street at sunset, strong backlight, sun low in front of the camera, lens flare, silhouettes of pedestrians crossing, a bus ahead, cars, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17406,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g4_08.png",
+  "group": "g4",
+  "prompt": "dashcam photo from inside a car, eye-level road view, morning sun glare on a Vietnamese road, backlit scene, a person crossing in front of a parked bus, high contrast, cars in shadow, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17407,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g5_01.png",
+  "group": "g5",
+  "prompt": "dashcam photo from inside a car, eye-level road view, crowded street in Ho Chi Minh City at evening rush hour, city buses, cars and many motorbikes in a traffic jam, pedestrians on the sidewalk, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17500,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g5_02.png",
+  "group": "g5",
+  "prompt": "dashcam photo from inside a car, eye-level road view, busy intersection in Hanoi at rush hour, a city bus at a bus stop with passengers boarding, cars and taxis waiting at a red light, people crossing, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17501,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g5_03.png",
+  "group": "g5",
+  "prompt": "dashcam photo from inside a car, eye-level road view, Vietnamese city at rush hour in light rain, buses and cars ahead, motorbike riders in colorful raincoats, pedestrians waiting at the curb, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17502,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g5_04.png",
+  "group": "g5",
+  "prompt": "dashcam photo from inside a car, eye-level road view, rush hour traffic in a Vietnamese city, two rows of cars, a bus changing lanes ahead, pedestrians walking between vehicles, golden hour, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17503,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": false
+ },
+ {
+  "file": "g5_05.png",
+  "group": "g5",
+  "prompt": "dashcam photo from inside a car, eye-level road view, crowded street in Ho Chi Minh City at evening rush hour, city buses, cars and many motorbikes in a traffic jam, pedestrians on the sidewalk, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17504,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g5_06.png",
+  "group": "g5",
+  "prompt": "dashcam photo from inside a car, eye-level road view, busy intersection in Hanoi at rush hour, a city bus at a bus stop with passengers boarding, cars and taxis waiting at a red light, people crossing, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17505,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g5_07.png",
+  "group": "g5",
+  "prompt": "dashcam photo from inside a car, eye-level road view, Vietnamese city at rush hour in light rain, buses and cars ahead, motorbike riders in colorful raincoats, pedestrians waiting at the curb, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17506,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ },
+ {
+  "file": "g5_08.png",
+  "group": "g5",
+  "prompt": "dashcam photo from inside a car, eye-level road view, rush hour traffic in a Vietnamese city, two rows of cars, a bus changing lanes ahead, pedestrians walking between vehicles, golden hour, photorealistic, natural proportions, sharp focus",
+  "negative": "cartoon, illustration, painting, 3d render, cgi, anime, deformed people, extra limbs, distorted face, melted vehicle, warped wheels, duplicated objects, text, watermark, blurry, lowres, aerial view, top-down view",
+  "seed": 17507,
+  "steps": 28,
+  "guidance": 6.5,
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "scheduler": "DPM++ Karras",
+  "size_generated": [
+   1344,
+   768
+  ],
+  "size_saved": [
+   1008,
+   576
+  ],
+  "kept": true
+ }
+]
